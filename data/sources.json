@@ -1,0 +1,2087 @@
+{
+  "updated": "2026-12-07",
+  "intro": {
+    "en": "Every textbook, research paper, linguistic standard, dataset, typeface, and software library used to prepare or verify this course is credited on this page.",
+    "fa": "همه کتاب ها، مقاله های پژوهشی، استانداردهای زبان شناختی، مجموعه داده ها، قلم ها و کتابخانه های نرم افزاری که در تهیه یا راستی آزمایی این دوره به کار رفته اند در همین صفحه ذکر شده اند."
+  },
+  "primary": [
+    {
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026)",
+      "authors": "Daniel Jurafsky & James H. Martin",
+      "kind": "Textbook",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "note": {
+        "en": "",
+        "fa": ""
+      }
+    },
+    {
+      "title": "SLP3 Official Lecture Slides",
+      "authors": "Daniel Jurafsky & James H. Martin",
+      "kind": "Lecture slides",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "note": {
+        "en": "",
+        "fa": ""
+      }
+    }
+  ],
+  "papers": [
+    {
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "authors": "Rico Sennrich, Barry Haddow & Alexandra Birch (2016)",
+      "url": "https://aclanthology.org/P16-1162/",
+      "topic": "Byte Pair Encoding for subword tokenization"
+    },
+    {
+      "title": "Byte-Pair Encoding is Suboptimal for Language Model Pretraining",
+      "authors": "Kaj Bostrom & Greg Durrett (2020)",
+      "url": "https://aclanthology.org/2020.findings-emnlp.414/",
+      "topic": "Leading space / word-boundary convention in modern BPE vs. Unigram LM"
+    },
+    {
+      "title": "Efficient Estimation of Word Representations in Vector Space & Distributed Representations of Words and Phrases",
+      "authors": "Tomas Mikolov et al. (2013)",
+      "url": "https://arxiv.org/abs/1310.4546",
+      "topic": "Word2Vec Skip-gram with Negative Sampling (unigram^0.75 noise)"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "authors": "Ashish Vaswani et al. (2017)",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "topic": "Scaled dot-product self-attention and Transformer architecture"
+    },
+    {
+      "title": "On Layer Normalization in the Transformer Architecture",
+      "authors": "Ruibin Xiong et al. (2020)",
+      "url": "https://arxiv.org/abs/2002.04745",
+      "topic": "Pre-norm vs. post-norm residual placement"
+    },
+    {
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": "Jacob Devlin et al. (2019)",
+      "url": "https://aclanthology.org/N19-1423/",
+      "topic": "Masked language modeling (80% [MASK] / 10% random / 10% unchanged)"
+    },
+    {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": "Edward J. Hu et al. (2021)",
+      "url": "https://arxiv.org/abs/2106.09685",
+      "topic": "Low-rank ΔW = (α/r)BA fine-tuning"
+    },
+    {
+      "title": "Training Language Models to Follow Instructions with Human Feedback",
+      "authors": "Long Ouyang et al. (2022)",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "topic": "SFT, reward modeling, and PPO-based RLHF"
+    },
+    {
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "authors": "Rafael Rafailov et al. (2023)",
+      "url": "https://arxiv.org/abs/2305.18290",
+      "topic": "DPO preference alignment without an explicit reward model"
+    },
+    {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": "Patrick Lewis et al. (2020)",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "topic": "Dense/sparse retrieval combined with generation"
+    },
+    {
+      "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+      "authors": "Stephen Robertson & Hugo Zaragoza (2009)",
+      "url": "https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf",
+      "topic": "BM25 term saturation (k1) and document-length normalization (b)"
+    },
+    {
+      "title": "chrF: character n-gram F-score for automatic MT evaluation",
+      "authors": "Maja Popović (2015)",
+      "url": "https://aclanthology.org/W15-3049/",
+      "topic": "Character n-gram precision/recall F-score (chrF / chrF++)"
+    },
+    {
+      "title": "High Fidelity Neural Audio Compression",
+      "authors": "Alexandre Défossez et al. (2022)",
+      "url": "https://arxiv.org/abs/2210.13438",
+      "topic": "EnCodec convolutional codec with Residual Vector Quantization (24 kHz → 75 Hz embeddings)"
+    },
+    {
+      "title": "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers",
+      "authors": "Chengyi Wang et al. (2023)",
+      "url": "https://arxiv.org/abs/2301.02111",
+      "topic": "VALL-E neural codec language modeling for TTS"
+    },
+    {
+      "title": "Long Short-Term Memory",
+      "authors": "Sepp Hochreiter & Jürgen Schmidhuber (1997)",
+      "url": "https://www.bioinf.jku.at/publications/older/2604.pdf",
+      "topic": "Additive cell state and gated recurrent memory"
+    },
+    {
+      "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+      "authors": "Kyunghyun Cho et al. (2014)",
+      "url": "https://aclanthology.org/D14-1179/",
+      "topic": "GRU reset/update gates"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "authors": "Jeffrey Pennington, Richard Socher & Christopher D. Manning (2014)",
+      "url": "https://aclanthology.org/D14-1162/",
+      "topic": "Global co-occurrence matrix factorization vs. PPMI/SGNS"
+    },
+    {
+      "title": "A Maximum Entropy Approach to Natural Language Processing",
+      "authors": "Adam L. Berger, Vincent J. Della Pietra & Stephen A. Della Pietra (1996)",
+      "url": "https://aclanthology.org/J96-1002/",
+      "topic": "Log-linear / maximum-entropy feature models underlying logistic regression & CRFs"
+    },
+    {
+      "title": "Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data",
+      "authors": "John Lafferty, Andrew McCallum & Fernando Pereira (2001)",
+      "url": "https://repository.upenn.edu/handle/20.500.14332/20230",
+      "topic": "Globally normalized discriminative sequence labeling"
+    },
+    {
+      "title": "The String-to-String Correction Problem & Binary Codes Capable of Correcting Deletions, Insertions, and Reversals",
+      "authors": "Robert A. Wagner & Michael J. Fischer (1974); Vladimir I. Levenshtein (1966)",
+      "url": "https://dl.acm.org/doi/10.1145/321796.321811",
+      "topic": "Dynamic-programming minimum edit distance"
+    },
+    {
+      "title": "Deep Biaffine Attention for Neural Dependency Parsing",
+      "authors": "Timothy Dozat & Christopher D. Manning (2017)",
+      "url": "https://openreview.net/forum?id=Hk95PK9le",
+      "topic": "Biaffine arc and label scoring; UAS / LAS"
+    },
+    {
+      "title": "Higher-order Coreference Resolution with Coarse-to-fine Inference",
+      "authors": "Kenton Lee, Luheng He & Luke Zettlemoyer (2018)",
+      "url": "https://aclanthology.org/N18-2108/",
+      "topic": "Span-pair mention ranking and MUC / B³ / CEAF evaluation"
+    },
+    {
+      "title": "Automatic Sense Disambiguation Using Machine Readable Dictionaries",
+      "authors": "Michael Lesk (1986)",
+      "url": "https://dl.acm.org/doi/10.1145/318723.318728",
+      "topic": "Gloss-overlap word sense disambiguation and Simplified Lesk"
+    },
+    {
+      "title": "A Mathematical Theory of Communication & Prediction and Entropy of Printed English",
+      "authors": "Claude E. Shannon (1948, 1951)",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "topic": "Entropy, cross-entropy, surprisal, and next-letter/word guessing"
+    }
+  ],
+  "standardsAndData": [
+    {
+      "name": "Universal Dependencies (UD v2)",
+      "url": "https://universaldependencies.org/",
+      "note": {
+        "en": "POS/dependency conventions including Persian ezafe (nmod) and light verbs (compound:lvc).",
+        "fa": "قراردادهای برچسب نقش دستوری و وابستگی، از جمله اضافه در فارسی (nmod) و فعل مرکب سبک (compound:lvc)."
+      }
+    },
+    {
+      "name": "Penn Treebank / Penn POS Tagset & BIO (IOB) Chunking Convention",
+      "url": "https://www.linguistik.hu-berlin.de/en/institut-en/professuren-en/korpuslinguistik/research/clarin-d/sfb632/d4/papers/guides/penn-treebank-pos",
+      "note": {
+        "en": "English POS ambiguity baselines and B-/I-/O entity span encoding.",
+        "fa": "مبنای مقایسه ابهام نقش دستوری انگلیسی و برچسب گذاری بازه نهادها با B و I و O."
+      }
+    },
+    {
+      "name": "Switchboard Dialogue Act (SWBD-DAMSL) — Jurafsky et al. (1997)",
+      "url": "https://web.stanford.edu/~jurafsky/ws97/",
+      "note": {
+        "en": "42 dialogue-act tags used in dialogue-act labeling examples.",
+        "fa": "۴۲ برچسب کنش گفتاری که در مثال های برچسب زنی گفتگو استفاده شده است."
+      }
+    },
+    {
+      "name": "Princeton WordNet",
+      "url": "https://wordnet.princeton.edu/",
+      "note": {
+        "en": "Sense gloss structure illustrated in word-sense disambiguation exercises.",
+        "fa": "ساختار تعریف معانی واژه ها در تمرین های رفع ابهام معنایی."
+      }
+    },
+    {
+      "name": "Unicode Standard, UAX #29 Text Segmentation & UAX #15 Normalization (NFC / NFD / NFKC / NFKD)",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "note": {
+        "en": "Grapheme clusters vs. code points vs. UTF-8 bytes, and Persian/Arabic ي/ك folding.",
+        "fa": "تفاوت خوشه نوشتاری، نقطه کد و بایت های UTF-8، و یکدست سازی ي و ك عربی به ی و ک فارسی."
+      }
+    }
+  ],
+  "designAndTooling": [
+    {
+      "name": "Inter — Rasmus Andersson",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://rsms.me/inter/"
+    },
+    {
+      "name": "Vazirmatn — Saber Rastikerdar & contributors",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/rastikerdar/vazirmatn"
+    },
+    {
+      "name": "JetBrains Mono — JetBrains",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://www.jetbrains.com/lp/mono/"
+    },
+    {
+      "name": "Material Symbols (Rounded) — Google",
+      "license": "Apache License 2.0",
+      "url": "https://fonts.google.com/icons"
+    },
+    {
+      "name": "KaTeX — Khan Academy & contributors",
+      "license": "MIT",
+      "url": "https://katex.org/"
+    },
+    {
+      "name": "KaTeX math fonts (Computer Modern / AMS derivatives)",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/KaTeX/katex-fonts"
+    },
+    {
+      "name": "Astro, React, Tailwind CSS & Nanostores",
+      "license": "MIT",
+      "url": "https://astro.build/"
+    }
+  ],
+  "methodNote": {
+    "en": "Supplementary study-session outlines were used solely to decide which topics deserve extra practice. Every formula, constant, and worked number was checked against the primary textbook and papers above; all explanatory prose, diagrams, and browser lab engines in this project are original implementations.",
+    "fa": "خلاصه های جلسات مطالعاتی مکمل تنها برای انتخاب مباحثی که تمرین بیشتری نیاز داشتند به کار رفته است. تمام روابط، ثابت ها و اعداد مثال های حل شده با کتاب مرجع اصلی و مقاله های بالا تطبیق داده شده اند و متن توضیحات، نمودارها و موتورهای آزمایشگاه در مرورگر همگی پیاده سازی مستقل همین پروژه هستند."
+  },
+  "chapterMap": [
+    {
+      "id": "1",
+      "title": "Introduction",
+      "published": true,
+      "pages": 34,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+      "sections": [
+        {
+          "section": "Introduction",
+          "page": 1
+        },
+        {
+          "section": "What is a Large Language Model?",
+          "page": 3
+        },
+        {
+          "section": "What do LLMs Learn From Word (Token) Prediction?",
+          "page": 6
+        },
+        {
+          "section": "Underpinnings: Neural Networks and Embeddings",
+          "page": 9
+        },
+        {
+          "section": "A Brief History of Speech and Language Processing",
+          "page": 10
+        },
+        {
+          "section": "Linguistic Structure and Interpretability",
+          "page": 12
+        },
+        {
+          "section": "How Language Models are Trained",
+          "page": 13
+        },
+        {
+          "section": "Inference",
+          "page": 19
+        },
+        {
+          "section": "Agents",
+          "page": 22
+        },
+        {
+          "section": "Evaluating Large Language Models",
+          "page": 23
+        },
+        {
+          "section": "Safety and Alignment",
+          "page": 27
+        },
+        {
+          "section": "Anthropomorphism and Terminology",
+          "page": 29
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "1. What Is NLP?",
+          "refs": [
+            {
+              "section": "1.1–1.6",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "مقدمه"
+    },
+    {
+      "id": "2",
+      "title": "Words and Tokens",
+      "published": true,
+      "pages": 36,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/2.pdf",
+      "sections": [
+        {
+          "section": "Words and Tokens",
+          "page": 1
+        },
+        {
+          "section": "Words",
+          "page": 2
+        },
+        {
+          "section": "Morphemes: Parts of Words",
+          "page": 5
+        },
+        {
+          "section": "Unicode",
+          "page": 7
+        },
+        {
+          "section": "Subword Tokenization: Byte-Pair Encoding",
+          "page": 10
+        },
+        {
+          "section": "Corpora",
+          "page": 15
+        },
+        {
+          "section": "Regular Expressions",
+          "page": 16
+        },
+        {
+          "section": "Simple Unix Tools for Word Tokenization",
+          "page": 24
+        },
+        {
+          "section": "Rule-based Tokenization",
+          "page": 26
+        },
+        {
+          "section": "Minimum Edit Distance",
+          "page": 28
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "3. Unicode & BPE",
+          "refs": [
+            {
+              "section": "2.1–2.3",
+              "page": 2
+            },
+            {
+              "section": "2.4 (Fig. 2.6)",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "module": "4. Regex & Edit Distance",
+          "refs": [
+            {
+              "section": "2.6–2.8",
+              "page": 16
+            },
+            {
+              "section": "2.9 (Eq. 2.19)",
+              "page": 28
+            },
+            {
+              "section": "Ex. 2.6 (ELIZA)",
+              "page": 34
+            }
+          ]
+        }
+      ],
+      "titleFa": "واژه ها و توکن ها"
+    },
+    {
+      "id": "3",
+      "title": "N-gram Language Models",
+      "published": true,
+      "pages": 26,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+      "sections": [
+        {
+          "section": "N-gram Language Models",
+          "page": 1
+        },
+        {
+          "section": "N-Grams",
+          "page": 2
+        },
+        {
+          "section": "Evaluating Language Models: Training and Test Sets",
+          "page": 7
+        },
+        {
+          "section": "Evaluating Language Models: Perplexity",
+          "page": 9
+        },
+        {
+          "section": "Sampling sentences from a language model",
+          "page": 11
+        },
+        {
+          "section": "Generalizing vs. overfitting the training set",
+          "page": 12
+        },
+        {
+          "section": "Smoothing, Interpolation, and Backoff",
+          "page": 14
+        },
+        {
+          "section": "Advanced: Perplexity's Relation to Entropy",
+          "page": 18
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "1. What Is NLP?",
+          "refs": [
+            {
+              "section": "3.1, 3.5",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "module": "5. N-gram LMs",
+          "refs": [
+            {
+              "section": "3.1",
+              "page": 2
+            },
+            {
+              "section": "3.3",
+              "page": 9
+            },
+            {
+              "section": "3.6",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "titleFa": "مدل های زبانی N-gram"
+    },
+    {
+      "id": "4",
+      "title": "Logistic Regression",
+      "published": true,
+      "pages": 37,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+      "sections": [
+        {
+          "section": "Logistic Regression",
+          "page": 1
+        },
+        {
+          "section": "Machine learning and classification",
+          "page": 2
+        },
+        {
+          "section": "The sigmoid function",
+          "page": 3
+        },
+        {
+          "section": "Classification with Logistic Regression",
+          "page": 6
+        },
+        {
+          "section": "Learning in Logistic Regression",
+          "page": 9
+        },
+        {
+          "section": "The cross-entropy loss function",
+          "page": 10
+        },
+        {
+          "section": "Gradient Descent",
+          "page": 12
+        },
+        {
+          "section": "Multinomial logistic regression",
+          "page": 17
+        },
+        {
+          "section": "Learning in Multinomial Logistic Regression",
+          "page": 20
+        },
+        {
+          "section": "Evaluation: Precision, Recall, F-measure",
+          "page": 21
+        },
+        {
+          "section": "Test sets and Cross-validation",
+          "page": 24
+        },
+        {
+          "section": "Statistical Significance Testing",
+          "page": 25
+        },
+        {
+          "section": "Avoiding Harms in Classification",
+          "page": 28
+        },
+        {
+          "section": "Interpreting models",
+          "page": 30
+        },
+        {
+          "section": "Advanced: Regularization",
+          "page": 30
+        },
+        {
+          "section": "Advanced: Deriving the Gradient Equation",
+          "page": 32
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "3. Unicode & BPE",
+          "refs": [
+            {
+              "section": "4.9",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "module": "6. Naive Bayes & F1",
+          "refs": [
+            {
+              "section": "4.9–4.10",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "module": "7. Logistic Regression",
+          "refs": [
+            {
+              "section": "4.1–4.2",
+              "page": 2
+            },
+            {
+              "section": "4.4–4.6",
+              "page": 9
+            },
+            {
+              "section": "4.7",
+              "page": 17
+            }
+          ]
+        }
+      ],
+      "titleFa": "رگرسیون لوجستیک"
+    },
+    {
+      "id": "5",
+      "title": "Embeddings",
+      "published": true,
+      "pages": 27,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+      "sections": [
+        {
+          "section": "Embeddings",
+          "page": 1
+        },
+        {
+          "section": "Lexical Semantics",
+          "page": 1
+        },
+        {
+          "section": "Vector Semantics: The Intuition",
+          "page": 4
+        },
+        {
+          "section": "Simple count-based embeddings",
+          "page": 6
+        },
+        {
+          "section": "Cosine for Measuring Similarity",
+          "page": 8
+        },
+        {
+          "section": "Word2vec",
+          "page": 10
+        },
+        {
+          "section": "Visualizing Embeddings",
+          "page": 16
+        },
+        {
+          "section": "Semantic properties of embeddings",
+          "page": 17
+        },
+        {
+          "section": "Bias and Embeddings",
+          "page": 19
+        },
+        {
+          "section": "Evaluating Vector Models",
+          "page": 21
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "9. Lexical Semantics & WSD",
+          "refs": [
+            {
+              "section": "5.1",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "module": "10. Word Embeddings",
+          "refs": [
+            {
+              "section": "5.2–5.4",
+              "page": 4
+            },
+            {
+              "section": "5.5",
+              "page": 10
+            },
+            {
+              "section": "5.8–5.9",
+              "page": 17
+            }
+          ]
+        }
+      ],
+      "titleFa": "بردارهای بازنمایی واژه"
+    },
+    {
+      "id": "6",
+      "title": "Neural Networks",
+      "published": true,
+      "pages": 27,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/6.pdf",
+      "sections": [
+        {
+          "section": "Neural Networks",
+          "page": 1
+        },
+        {
+          "section": "Units",
+          "page": 2
+        },
+        {
+          "section": "The XOR problem",
+          "page": 4
+        },
+        {
+          "section": "Feedforward Neural Networks",
+          "page": 6
+        },
+        {
+          "section": "Feedforward networks for NLP: Classification",
+          "page": 11
+        },
+        {
+          "section": "Embeddings as the input to neural net classifiers",
+          "page": 13
+        },
+        {
+          "section": "Training Neural Nets",
+          "page": 18
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "11. Neural Nets & RNNs",
+          "refs": [
+            {
+              "section": "6.1–6.3",
+              "page": 2
+            },
+            {
+              "section": "6.6",
+              "page": 18
+            }
+          ]
+        }
+      ],
+      "titleFa": "شبکه های عصبی"
+    },
+    {
+      "id": "7",
+      "title": "Transformers and Pretraining",
+      "published": true,
+      "pages": 34,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+      "sections": [
+        {
+          "section": "Transformers and Pretraining",
+          "page": 1
+        },
+        {
+          "section": "Attention",
+          "page": 3
+        },
+        {
+          "section": "Transformer Blocks",
+          "page": 8
+        },
+        {
+          "section": "Parallelizing computation using a single matrix X",
+          "page": 12
+        },
+        {
+          "section": "The input: embeddings for token and position",
+          "page": 15
+        },
+        {
+          "section": "The Language Modeling Head",
+          "page": 17
+        },
+        {
+          "section": "Decoding",
+          "page": 20
+        },
+        {
+          "section": "Pretraining Transformer LLMs",
+          "page": 25
+        },
+        {
+          "section": "Current models and some numbers",
+          "page": 28
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "12. Transformers & LLMs",
+          "refs": [
+            {
+              "section": "7.1–7.2",
+              "page": 3
+            },
+            {
+              "section": "7.6",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "titleFa": "ترنسفورمرها و پیش آموزش"
+    },
+    {
+      "id": "8",
+      "title": "Post-training",
+      "published": true,
+      "pages": 17,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "sections": [
+        {
+          "section": "Post-training",
+          "page": 1
+        },
+        {
+          "section": "Instruction Tuning",
+          "page": 2
+        },
+        {
+          "section": "Parameter Efficient Fine Tuning",
+          "page": 5
+        },
+        {
+          "section": "Learning from Preferences",
+          "page": 7
+        },
+        {
+          "section": "LLM Alignment via Preference-Based Learning",
+          "page": 11
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "12. Transformers & LLMs",
+          "refs": [
+            {
+              "section": "8.1–8.4",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "titleFa": "پس آموزش"
+    },
+    {
+      "id": "9",
+      "title": "Masked Language Models",
+      "published": true,
+      "pages": 17,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/9.pdf",
+      "sections": [
+        {
+          "section": "Masked Language Models",
+          "page": 1
+        },
+        {
+          "section": "Three architectures for language models",
+          "page": 1
+        },
+        {
+          "section": "Bidirectional Transformer Encoders",
+          "page": 2
+        },
+        {
+          "section": "Training Bidirectional Encoders",
+          "page": 5
+        },
+        {
+          "section": "Fine-Tuning for Classification",
+          "page": 9
+        },
+        {
+          "section": "Fine-Tuning for Sequence Labeling: Named Entity Recognition",
+          "page": 12
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "8. POS, HMMs & NER",
+          "refs": [
+            {
+              "section": "9.5",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "module": "12. Transformers & LLMs",
+          "refs": [
+            {
+              "section": "9.1–9.3",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "مدل های زبانی ماسک دار"
+    },
+    {
+      "id": "10",
+      "title": "Interpretability",
+      "published": true,
+      "pages": 10,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/10.pdf",
+      "sections": [
+        {
+          "section": "Interpretability",
+          "page": 1
+        },
+        {
+          "section": "Contextual Embeddings",
+          "page": 1
+        },
+        {
+          "section": "Probing",
+          "page": 5
+        },
+        {
+          "section": "The Logit Lens",
+          "page": 6
+        },
+        {
+          "section": "Sparse Auto-Encoders",
+          "page": 8
+        },
+        {
+          "section": "Causal Interpretability Techniques",
+          "page": 8
+        },
+        {
+          "section": "In-Context Learning and Induction Heads",
+          "page": 8
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "12. Transformers & LLMs",
+          "refs": [
+            {
+              "section": "10.1–10.6",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "تفسیرپذیری"
+    },
+    {
+      "id": "11",
+      "title": "Retrieval-based Models",
+      "published": true,
+      "pages": 25,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+      "sections": [
+        {
+          "section": "Retrieval-based Models",
+          "page": 1
+        },
+        {
+          "section": "Information Retrieval",
+          "page": 3
+        },
+        {
+          "section": "Evaluation of Information-Retrieval Systems",
+          "page": 10
+        },
+        {
+          "section": "Information Retrieval with Dense Vectors",
+          "page": 13
+        },
+        {
+          "section": "Retrieval-Augmented Generation (RAG)",
+          "page": 16
+        },
+        {
+          "section": "Datasets",
+          "page": 18
+        },
+        {
+          "section": "Evaluating Question Answering",
+          "page": 19
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "12. Transformers & LLMs",
+          "refs": [
+            {
+              "section": "11.1, 11.4",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "titleFa": "مدل های مبتنی بر بازیابی"
+    },
+    {
+      "id": "12",
+      "title": "Agents (Announced — Not Yet Published)",
+      "published": false,
+      "pages": null,
+      "url": null,
+      "sections": [],
+      "usedInModules": [],
+      "titleFa": "عامل های هوشمند و استفاده از ابزار"
+    },
+    {
+      "id": "13",
+      "title": "Machine Translation",
+      "published": true,
+      "pages": 29,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+      "sections": [
+        {
+          "section": "Machine Translation",
+          "page": 1
+        },
+        {
+          "section": "Language Divergences and Typology",
+          "page": 2
+        },
+        {
+          "section": "Machine Translation using Encoder-Decoder",
+          "page": 6
+        },
+        {
+          "section": "Details of the Encoder-Decoder Model",
+          "page": 9
+        },
+        {
+          "section": "Decoding in MT: Beam Search",
+          "page": 11
+        },
+        {
+          "section": "Translating in low-resource situations",
+          "page": 16
+        },
+        {
+          "section": "MT Evaluation",
+          "page": 18
+        },
+        {
+          "section": "Bias and Ethical Issues",
+          "page": 21
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "ترجمه ماشینی"
+    },
+    {
+      "id": "14",
+      "title": "RNNs and LSTMs",
+      "published": true,
+      "pages": 27,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+      "sections": [
+        {
+          "section": "RNNs and LSTMs",
+          "page": 1
+        },
+        {
+          "section": "Recurrent Neural Networks",
+          "page": 1
+        },
+        {
+          "section": "RNNs as Language Models",
+          "page": 4
+        },
+        {
+          "section": "RNNs for other NLP tasks",
+          "page": 8
+        },
+        {
+          "section": "Stacked and Bidirectional RNN architectures",
+          "page": 11
+        },
+        {
+          "section": "The LSTM",
+          "page": 13
+        },
+        {
+          "section": "The Encoder-Decoder Model with RNNs",
+          "page": 17
+        },
+        {
+          "section": "Attention",
+          "page": 21
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "11. Neural Nets & RNNs",
+          "refs": [
+            {
+              "section": "14.1–14.2",
+              "page": 1
+            },
+            {
+              "section": "14.5",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "titleFa": "شبکه های RNN و LSTM"
+    },
+    {
+      "id": "15",
+      "title": "Phonetics and Speech Feature Extraction",
+      "published": true,
+      "pages": 31,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/15.pdf",
+      "sections": [
+        {
+          "section": "Phonetics and Speech Feature Extraction",
+          "page": 1
+        },
+        {
+          "section": "Speech Sounds and Phonetic Transcription",
+          "page": 1
+        },
+        {
+          "section": "Articulatory Phonetics",
+          "page": 3
+        },
+        {
+          "section": "Prosody",
+          "page": 8
+        },
+        {
+          "section": "Acoustic Phonetics and Signals",
+          "page": 10
+        },
+        {
+          "section": "Feature Extraction for Speech Recognition: Log Mel Spectrum",
+          "page": 20
+        },
+        {
+          "section": "MFCC: Mel Frequency Cepstral Coefficients",
+          "page": 25
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "2. Linguistic Levels",
+          "refs": [
+            {
+              "section": "15.1–15.3",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "آواشناسی و استخراج ویژگی های گفتار"
+    },
+    {
+      "id": "16",
+      "title": "Automatic Speech Recognition",
+      "published": true,
+      "pages": 28,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/16.pdf",
+      "sections": [
+        {
+          "section": "Automatic Speech Recognition",
+          "page": 1
+        },
+        {
+          "section": "The Automatic Speech Recognition Task",
+          "page": 2
+        },
+        {
+          "section": "Convolutional Neural Networks",
+          "page": 4
+        },
+        {
+          "section": "The Encoder-Decoder Architecture for ASR",
+          "page": 8
+        },
+        {
+          "section": "Self-supervised models: HuBERT",
+          "page": 13
+        },
+        {
+          "section": "CTC",
+          "page": 17
+        },
+        {
+          "section": "ASR Evaluation: Word Error Rate",
+          "page": 21
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "بازشناسی خودکار گفتار"
+    },
+    {
+      "id": "17",
+      "title": "Text-to-Speech",
+      "published": true,
+      "pages": 15,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/17.pdf",
+      "sections": [
+        {
+          "section": "Text-to-Speech",
+          "page": 1
+        },
+        {
+          "section": "TTS overview",
+          "page": 2
+        },
+        {
+          "section": "Using a codec to learn discrete audio tokens",
+          "page": 3
+        },
+        {
+          "section": "VALL-E: Generating audio with 2-stage LM",
+          "page": 9
+        },
+        {
+          "section": "TTS Evaluation",
+          "page": 11
+        },
+        {
+          "section": "Other speech tasks",
+          "page": 12
+        },
+        {
+          "section": "Spoken Language Models",
+          "page": 12
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "تبدیل متن به گفتار"
+    },
+    {
+      "id": "18",
+      "title": "Sequence Labeling for Parts of Speech and Named Entities",
+      "published": true,
+      "pages": 27,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/18.pdf",
+      "sections": [
+        {
+          "section": "Sequence Labeling for Parts of Speech and Named Entities",
+          "page": 1
+        },
+        {
+          "section": "(Mostly) English Word Classes",
+          "page": 1
+        },
+        {
+          "section": "Part-of-Speech Tagging",
+          "page": 4
+        },
+        {
+          "section": "Named Entities and Named Entity Tagging",
+          "page": 6
+        },
+        {
+          "section": "HMM Part-of-Speech Tagging",
+          "page": 8
+        },
+        {
+          "section": "Conditional Random Fields (CRFs)",
+          "page": 15
+        },
+        {
+          "section": "Evaluation of Named Entity Recognition",
+          "page": 20
+        },
+        {
+          "section": "Further Details",
+          "page": 20
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "8. POS, HMMs & NER",
+          "refs": [
+            {
+              "section": "18.1–18.2",
+              "page": 1
+            },
+            {
+              "section": "18.4",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "titleFa": "برچسب زنی دنباله برای ادوات سخن و موجودیت های نامدار"
+    },
+    {
+      "id": "19",
+      "title": "Context-Free Grammars and Constituency Parsing",
+      "published": true,
+      "pages": 26,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/19.pdf",
+      "sections": [
+        {
+          "section": "Context-Free Grammars and Constituency Parsing",
+          "page": 1
+        },
+        {
+          "section": "Constituency",
+          "page": 2
+        },
+        {
+          "section": "Context-Free Grammars",
+          "page": 2
+        },
+        {
+          "section": "Treebanks",
+          "page": 6
+        },
+        {
+          "section": "Grammar Equivalence and Normal Form",
+          "page": 8
+        },
+        {
+          "section": "Ambiguity",
+          "page": 9
+        },
+        {
+          "section": "CKY Parsing: A Dynamic Programming Approach",
+          "page": 11
+        },
+        {
+          "section": "Span-Based Neural Constituency Parsing",
+          "page": 17
+        },
+        {
+          "section": "Evaluating Parsers",
+          "page": 19
+        },
+        {
+          "section": "Heads and Head-Finding",
+          "page": 20
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "2. Linguistic Levels",
+          "refs": [
+            {
+              "section": "19.1",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "titleFa": "دستورهای مستقل از متن و تجزیه سازه ای"
+    },
+    {
+      "id": "20",
+      "title": "Dependency Parsing",
+      "published": true,
+      "pages": 26,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/20.pdf",
+      "sections": [
+        {
+          "section": "Dependency Parsing",
+          "page": 1
+        },
+        {
+          "section": "Dependency Relations",
+          "page": 2
+        },
+        {
+          "section": "Transition-Based Dependency Parsing",
+          "page": 6
+        },
+        {
+          "section": "Graph-Based Dependency Parsing",
+          "page": 15
+        },
+        {
+          "section": "Evaluation",
+          "page": 21
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "2. Linguistic Levels",
+          "refs": [
+            {
+              "section": "20.1",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "تجزیه وابستگی"
+    },
+    {
+      "id": "21",
+      "title": "Information Extraction: Relations, Events, and Time",
+      "published": true,
+      "pages": 28,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/21.pdf",
+      "sections": [
+        {
+          "section": "Information Extraction: Relations, Events, and Time",
+          "page": 1
+        },
+        {
+          "section": "Relation Extraction",
+          "page": 2
+        },
+        {
+          "section": "Relation Extraction Algorithms",
+          "page": 4
+        },
+        {
+          "section": "Extracting Events",
+          "page": 12
+        },
+        {
+          "section": "Representing Time",
+          "page": 13
+        },
+        {
+          "section": "Representing Aspect",
+          "page": 16
+        },
+        {
+          "section": "Temporally Annotated Datasets: TimeBank",
+          "page": 17
+        },
+        {
+          "section": "Automatic Temporal Analysis",
+          "page": 18
+        },
+        {
+          "section": "Template Filling",
+          "page": 22
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "استخراج اطلاعات: روابط، رخدادها و زمان"
+    },
+    {
+      "id": "22",
+      "title": "Semantic Role Labeling",
+      "published": true,
+      "pages": 22,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/22.pdf",
+      "sections": [
+        {
+          "section": "Semantic Role Labeling",
+          "page": 1
+        },
+        {
+          "section": "Semantic Roles",
+          "page": 2
+        },
+        {
+          "section": "Diathesis Alternations",
+          "page": 2
+        },
+        {
+          "section": "Semantic Roles: Problems with Thematic Roles",
+          "page": 4
+        },
+        {
+          "section": "The Proposition Bank",
+          "page": 5
+        },
+        {
+          "section": "FrameNet",
+          "page": 6
+        },
+        {
+          "section": "Selectional Restrictions",
+          "page": 12
+        },
+        {
+          "section": "Primitive Decomposition of Predicates",
+          "page": 16
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "برچسب زنی نقش های معنایی"
+    },
+    {
+      "id": "23",
+      "title": "Lexicons for Sentiment, Affect, and Connotation",
+      "published": true,
+      "pages": 23,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/23.pdf",
+      "sections": [
+        {
+          "section": "Lexicons for Sentiment, Affect, and Connotation",
+          "page": 1
+        },
+        {
+          "section": "Defining Emotion",
+          "page": 2
+        },
+        {
+          "section": "Available Sentiment and Affect Lexicons",
+          "page": 4
+        },
+        {
+          "section": "Creating Affect Lexicons by Human Labeling",
+          "page": 5
+        },
+        {
+          "section": "Semi-supervised Induction of Affect Lexicons",
+          "page": 7
+        },
+        {
+          "section": "Supervised Learning of Word Sentiment",
+          "page": 10
+        },
+        {
+          "section": "Using Lexicons for Sentiment Recognition",
+          "page": 15
+        },
+        {
+          "section": "Using Lexicons for Affect Recognition",
+          "page": 16
+        },
+        {
+          "section": "Lexicon-based methods for Entity-Centric Affect",
+          "page": 17
+        },
+        {
+          "section": "Connotation Frames",
+          "page": 17
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "واژه نامه های احساسات، عاطفه و بار معنایی"
+    },
+    {
+      "id": "24",
+      "title": "Coreference Resolution and Entity Linking",
+      "published": true,
+      "pages": 34,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/24.pdf",
+      "sections": [
+        {
+          "section": "Coreference Resolution and Entity Linking",
+          "page": 1
+        },
+        {
+          "section": "Coreference Phenomena: Linguistic Background",
+          "page": 4
+        },
+        {
+          "section": "Coreference Tasks and Datasets",
+          "page": 9
+        },
+        {
+          "section": "Mention Detection",
+          "page": 10
+        },
+        {
+          "section": "Architectures for Coreference Algorithms",
+          "page": 13
+        },
+        {
+          "section": "Classifiers using hand-built features",
+          "page": 15
+        },
+        {
+          "section": "A neural mention-ranking algorithm",
+          "page": 17
+        },
+        {
+          "section": "Entity Linking",
+          "page": 20
+        },
+        {
+          "section": "Evaluation of Coreference Resolution",
+          "page": 24
+        },
+        {
+          "section": "Winograd Schema problems",
+          "page": 25
+        },
+        {
+          "section": "Gender Bias in Coreference",
+          "page": 26
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "2. Linguistic Levels",
+          "refs": [
+            {
+              "section": "24.1",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "رفع هم مرجعی و پیوند موجودیت ها"
+    },
+    {
+      "id": "25",
+      "title": "Discourse Coherence",
+      "published": true,
+      "pages": 25,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/25.pdf",
+      "sections": [
+        {
+          "section": "Discourse Coherence",
+          "page": 1
+        },
+        {
+          "section": "Coherence Relations",
+          "page": 3
+        },
+        {
+          "section": "Discourse Structure Parsing",
+          "page": 6
+        },
+        {
+          "section": "Centering and Entity-Based Coherence",
+          "page": 10
+        },
+        {
+          "section": "Representation learning models for local coherence",
+          "page": 14
+        },
+        {
+          "section": "Global Coherence",
+          "page": 16
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "انسجام گفتمان"
+    },
+    {
+      "id": "26",
+      "title": "Conversation and its Structure",
+      "published": true,
+      "pages": 9,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/26.pdf",
+      "sections": [
+        {
+          "section": "Conversation and its Structure",
+          "page": 1
+        },
+        {
+          "section": "Properties of Human Conversation",
+          "page": 1
+        },
+        {
+          "section": "Dialog Acts and Corpora",
+          "page": 5
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "گفتگو و ساختار آن"
+    },
+    {
+      "id": "A",
+      "title": "Hidden Markov Models",
+      "published": true,
+      "pages": 17,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/a.pdf",
+      "sections": [
+        {
+          "section": "Hidden Markov Models",
+          "page": 1
+        },
+        {
+          "section": "Markov Chains",
+          "page": 1
+        },
+        {
+          "section": "The Hidden Markov Model",
+          "page": 2
+        },
+        {
+          "section": "Likelihood Computation: The Forward Algorithm",
+          "page": 4
+        },
+        {
+          "section": "Decoding: The Viterbi Algorithm",
+          "page": 7
+        },
+        {
+          "section": "HMM Training: The Forward-Backward Algorithm",
+          "page": 10
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "8. POS, HMMs & NER",
+          "refs": [
+            {
+              "section": "A.3–A.4",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "titleFa": "مدل های مارکوف پنهان"
+    },
+    {
+      "id": "B",
+      "title": "Naive Bayes, Text Classification, and Sentiment",
+      "published": true,
+      "pages": 23,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/b.pdf",
+      "sections": [
+        {
+          "section": "Naive Bayes, Text Classification, and Sentiment",
+          "page": 1
+        },
+        {
+          "section": "Naive Bayes Classifiers",
+          "page": 2
+        },
+        {
+          "section": "Training the Naive Bayes Classifier",
+          "page": 5
+        },
+        {
+          "section": "Worked example",
+          "page": 6
+        },
+        {
+          "section": "Optimizing for Sentiment Analysis",
+          "page": 7
+        },
+        {
+          "section": "Naive Bayes for other text classification tasks",
+          "page": 9
+        },
+        {
+          "section": "Naive Bayes as a Language Model",
+          "page": 10
+        },
+        {
+          "section": "Evaluation: Precision, Recall, F-measure",
+          "page": 11
+        },
+        {
+          "section": "Test sets and Cross-validation",
+          "page": 13
+        },
+        {
+          "section": "Statistical Significance Testing",
+          "page": 14
+        },
+        {
+          "section": "Avoiding Harms in Classification",
+          "page": 18
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "6. Naive Bayes & F1",
+          "refs": [
+            {
+              "section": "B.1",
+              "page": 2
+            },
+            {
+              "section": "B.1 (worked example)",
+              "page": 6
+            },
+            {
+              "section": "B.1.1",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "titleFa": "بیز ساده، طبقه بندی متن و تحلیل احساسات"
+    },
+    {
+      "id": "C",
+      "title": "Kneser–Ney Smoothing",
+      "published": true,
+      "pages": 4,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/c.pdf",
+      "sections": [
+        {
+          "section": "Kneser-Ney Smoothing",
+          "page": 1
+        },
+        {
+          "section": "Absolute Discounting",
+          "page": 1
+        },
+        {
+          "section": "Kneser-Ney Discounting",
+          "page": 2
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "5. N-gram LMs",
+          "refs": [
+            {
+              "section": "C.1–C.2",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "هموارسازی نِزر-نی"
+    },
+    {
+      "id": "D",
+      "title": "Spelling Correction and the Noisy Channel",
+      "published": true,
+      "pages": 14,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/d.pdf",
+      "sections": [
+        {
+          "section": "Spelling Correction and the Noisy Channel",
+          "page": 1
+        },
+        {
+          "section": "The Noisy Channel Model",
+          "page": 2
+        },
+        {
+          "section": "Real-word spelling errors",
+          "page": 7
+        },
+        {
+          "section": "Noisy Channel Model: The State of the Art",
+          "page": 9
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "4. Regex & Edit Distance",
+          "refs": [
+            {
+              "section": "D.1",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "اصلاح املا و کانال نویزی"
+    },
+    {
+      "id": "E",
+      "title": "Statistical Constituency Parsing",
+      "published": true,
+      "pages": 21,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/e.pdf",
+      "sections": [
+        {
+          "section": "Statistical Constituency Parsing",
+          "page": 1
+        },
+        {
+          "section": "Probabilistic Context-Free Grammars",
+          "page": 1
+        },
+        {
+          "section": "Probabilistic CKY Parsing of PCFGs",
+          "page": 6
+        },
+        {
+          "section": "Ways to Learn PCFG Rule Probabilities",
+          "page": 7
+        },
+        {
+          "section": "Problems with PCFGs",
+          "page": 8
+        },
+        {
+          "section": "Improving PCFGs by Splitting Non-Terminals",
+          "page": 11
+        },
+        {
+          "section": "Probabilistic Lexicalized CFGs",
+          "page": 13
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "تجزیه سازه ای آماری"
+    },
+    {
+      "id": "F",
+      "title": "Constituency Grammars",
+      "published": true,
+      "pages": 24,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/f.pdf",
+      "sections": [
+        {
+          "section": "Constituency Grammars",
+          "page": 1
+        },
+        {
+          "section": "Constituency",
+          "page": 1
+        },
+        {
+          "section": "Context-Free Grammars",
+          "page": 2
+        },
+        {
+          "section": "Some Grammar Rules for English",
+          "page": 7
+        },
+        {
+          "section": "Treebanks",
+          "page": 14
+        },
+        {
+          "section": "Grammar Equivalence and Normal Form",
+          "page": 19
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "دستورهای سازه ای"
+    },
+    {
+      "id": "G",
+      "title": "Combinatory Categorial Grammar",
+      "published": true,
+      "pages": 13,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/g.pdf",
+      "sections": [
+        {
+          "section": "Combinatory Categorial Grammar",
+          "page": 1
+        },
+        {
+          "section": "CCG Categories",
+          "page": 1
+        },
+        {
+          "section": "The Lexicon",
+          "page": 1
+        },
+        {
+          "section": "Rules",
+          "page": 2
+        },
+        {
+          "section": "CCGbank",
+          "page": 5
+        },
+        {
+          "section": "Ambiguity in CCG",
+          "page": 6
+        },
+        {
+          "section": "CCG Parsing",
+          "page": 7
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "دستور مقوله ای ترکیبی (CCG)"
+    },
+    {
+      "id": "H",
+      "title": "Logical Representations of Sentence Meaning",
+      "published": true,
+      "pages": 24,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/h.pdf",
+      "sections": [
+        {
+          "section": "Logical Representations of Sentence Meaning",
+          "page": 1
+        },
+        {
+          "section": "Computational Desiderata for Representations",
+          "page": 2
+        },
+        {
+          "section": "Model-Theoretic Semantics",
+          "page": 4
+        },
+        {
+          "section": "First-Order Logic",
+          "page": 7
+        },
+        {
+          "section": "Event and State Representations",
+          "page": 14
+        },
+        {
+          "section": "Description Logics",
+          "page": 15
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "بازنمایی های منطقی معنای جمله"
+    },
+    {
+      "id": "I",
+      "title": "Word Senses and WordNet",
+      "published": true,
+      "pages": 21,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/i.pdf",
+      "sections": [
+        {
+          "section": "Word Senses and WordNet",
+          "page": 1
+        },
+        {
+          "section": "Word Senses",
+          "page": 2
+        },
+        {
+          "section": "Relations Between Senses",
+          "page": 4
+        },
+        {
+          "section": "WordNet: A Database of Lexical Relations",
+          "page": 5
+        },
+        {
+          "section": "Word Sense Disambiguation",
+          "page": 8
+        },
+        {
+          "section": "Alternate WSD algorithms and Tasks",
+          "page": 12
+        },
+        {
+          "section": "Using Thesauruses to Improve Embeddings",
+          "page": 14
+        },
+        {
+          "section": "Word Sense Induction",
+          "page": 15
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "2. Linguistic Levels",
+          "refs": [
+            {
+              "section": "I.1–I.4",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "module": "9. Lexical Semantics & WSD",
+          "refs": [
+            {
+              "section": "I.1–I.6",
+              "page": 1
+            },
+            {
+              "section": "I (Fig. I.10)",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "titleFa": "معانی واژه و شبکه WordNet"
+    },
+    {
+      "id": "J",
+      "title": "Pointwise Mutual Information (PMI)",
+      "published": true,
+      "pages": 4,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/j.pdf",
+      "sections": [
+        {
+          "section": "Pointwise Mutual Information (PMI)",
+          "page": 1
+        }
+      ],
+      "usedInModules": [
+        {
+          "module": "9. Lexical Semantics & WSD",
+          "refs": [
+            {
+              "section": "J.1",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "titleFa": "اطلاعات متقابل نقطه ای (PMI)"
+    },
+    {
+      "id": "K",
+      "title": "Frame-Based Dialogue Systems",
+      "published": true,
+      "pages": 11,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/k.pdf",
+      "sections": [
+        {
+          "section": "Frame-Based Dialogue Systems",
+          "page": 1
+        },
+        {
+          "section": "Frames and Slot Filling",
+          "page": 1
+        },
+        {
+          "section": "Dialogue Acts and Dialogue State",
+          "page": 4
+        }
+      ],
+      "usedInModules": [],
+      "titleFa": "سامانه های گفتگوی چارچوب محور"
+    }
+  ]
+}

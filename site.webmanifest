@@ -1,0 +1,30 @@
+{
+  "name": "NLP Lab — آزمایشگاه پردازش زبان طبیعی",
+  "short_name": "NLP Lab",
+  "description": "Bilingual (English & Persian) Natural Language Processing lessons and 25 interactive algorithm labs running locally in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#4f46e5",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "reference"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /nlp_course/settings/
+Disallow: /nlp_course/fa/settings/
+Disallow: /nlp_course/profile/
+Disallow: /nlp_course/fa/profile/
+
+Sitemap: https://sinamajidi.github.io/nlp_course/sitemap-index.xml

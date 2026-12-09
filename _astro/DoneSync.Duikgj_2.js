@@ -1,0 +1,1 @@
+import{r as s}from"./index.DLkBFFtG.js";import{b as t,s as o}from"./use-stores.DfQu_JwE.js";import"./index.BeR2BGP9.js";import"./store.B2nil3Cr.js";function f(){const r=t();return s.useEffect(()=>{o(r)},[r]),null}export{f as default};

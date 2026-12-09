@@ -1,0 +1,22 @@
+{
+  "displayName": {
+    "en": "Sina M",
+    "fa": "سینا م"
+  },
+  "role": {
+    "en": "Author",
+    "fa": "نویسنده"
+  },
+  "bio": {
+    "en": "Passionate about AI, Digital Electronics, and Embedded Systems",
+    "fa": "علاقه مند به هوش مصنوعی، الکترونیک دیجیتال، سیستم های نهفته"
+  },
+  "focusAreas": {
+    "en": ["Natural Language Processing", "Interactive Learning"],
+    "fa": ["پردازش زبان طبیعی", "یادگیری تعاملی"]
+  },
+  "links": {
+    "github": "https://github.com/Sinamajidi",
+    "website": "https://sinamajidi.github.io/"
+  }
+}

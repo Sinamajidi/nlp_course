@@ -1,0 +1,1078 @@
+[
+    {
+        "id": "nlp",
+        "en": "Natural Language Processing (NLP)",
+        "fa": "پردازش زبان طبیعی",
+        "aliases": [],
+        "definition": "The engineering and computer-science field building systems that analyze, interpret, and generate human language in text or speech.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "computational-linguistics",
+        "en": "Computational Linguistics",
+        "fa": "زبان شناسی محاسباتی",
+        "aliases": [],
+        "definition": "The scientific study of human language using formal and computational models, closely allied with applied NLP.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "surprisal",
+        "en": "Surprisal (Information Content)",
+        "fa": "غافلگیری (محتوای اطلاعاتی)",
+        "aliases": [
+            "information content",
+            "self-information"
+        ],
+        "definition": "Negative log-probability of an event, in bits; rare/unexpected tokens have higher surprisal.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "ambiguity",
+        "en": "Ambiguity",
+        "fa": "ابهام",
+        "aliases": [],
+        "definition": "The property of a linguistic expression having more than one possible parse, sense, or interpretation.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "compositionality",
+        "en": "Compositionality",
+        "fa": "ترکیبی بودن معنا",
+        "aliases": [],
+        "definition": "The principle that the meaning of a complex expression is determined by the meanings of its parts and the rules combining them.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "idiom",
+        "en": "Idiom / Non-compositional phrase",
+        "fa": "اصطلاح / عبارت غیرترکیبی",
+        "aliases": [],
+        "definition": "A multiword expression whose meaning cannot be derived literally from its component words (e.g., \"kick the bucket\", «خرس گنده»).",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "llm",
+        "en": "Large Language Model (LLM)",
+        "fa": "مدل زبانی بزرگ",
+        "aliases": [],
+        "definition": "A large-scale neural network (usually a Transformer) pretrained on massive text to model token probabilities, then post-trained for tasks and alignment.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "hallucination",
+        "en": "Hallucination",
+        "fa": "توهم",
+        "aliases": [],
+        "definition": "Fluent model output containing fabricated, unsupported, or factually incorrect claims.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "in-context-learning",
+        "en": "In-Context Learning (ICL)",
+        "fa": "یادگیری در بافت",
+        "aliases": [
+            "few-shot prompting"
+        ],
+        "definition": "Adapting model behavior from instructions or demonstrations inside the prompt during the forward pass, without updating weights.",
+        "module": "what-is-nlp",
+        "moduleTitle": "What Is NLP? Modalities, Applications & Ambiguity"
+    },
+    {
+        "id": "phonetics",
+        "en": "Phonetics",
+        "fa": "آواشناسی",
+        "aliases": [],
+        "definition": "Study of the physical production, acoustic properties, and perception of speech sounds (phones).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "phonology",
+        "en": "Phonology",
+        "fa": "واج شناسی",
+        "aliases": [],
+        "definition": "Study of how sounds pattern and contrast meaning within a particular language (phonemes).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "phoneme",
+        "en": "Phoneme",
+        "fa": "واج",
+        "aliases": [],
+        "definition": "The smallest contrastive sound unit in a language; swapping phonemes changes word identity (written in /slashes/).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "morpheme",
+        "en": "Morpheme",
+        "fa": "وند",
+        "aliases": [],
+        "definition": "The smallest meaning-bearing unit of language (root, prefix, suffix, infix).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "lemma",
+        "en": "Lemma (Citation Form)",
+        "fa": "لم (شکل مدخل واژه نامه)",
+        "aliases": [],
+        "definition": "The dictionary base form grouping inflected variants: am/is/are/was → be.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "stem",
+        "en": "Stem",
+        "fa": "بن",
+        "aliases": [],
+        "definition": "The morphological base to which inflectional affixes attach; in Persian verbs, distinct present (خوان) and past (خواند) stems.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "inflection",
+        "en": "Inflection",
+        "fa": "تصریف",
+        "aliases": [],
+        "definition": "Morphological variation marking grammatical features (tense, number, person) without changing core lexeme class.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "derivation",
+        "en": "Derivation",
+        "fa": "اشتقاق",
+        "aliases": [],
+        "definition": "Morphological process creating a new lexeme or changing word class (خواندن → خواننده).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "clitic",
+        "en": "Clitic",
+        "fa": "وند چسبان",
+        "aliases": [],
+        "definition": "A grammatically independent element that attaches phonologically or orthographically to a host (دیدم + ش → دیدمش).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "constituency",
+        "en": "Constituency Parsing",
+        "fa": "تجزیه سازه ای",
+        "aliases": [],
+        "definition": "Grouping words into nested hierarchical phrases (NP, VP, PP) licensed by grammar rules.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "dependency",
+        "en": "Dependency Parsing",
+        "fa": "تجزیه وابستگی",
+        "aliases": [],
+        "definition": "Representing sentence syntax as directed labeled arcs between a head word and its dependents.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "pragmatics",
+        "en": "Pragmatics",
+        "fa": "کاربست شناسی",
+        "aliases": [],
+        "definition": "Study of how context, speaker intent, and shared knowledge shape utterance meaning (speech acts, implicature).",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "discourse",
+        "en": "Discourse",
+        "fa": "گفتمان",
+        "aliases": [],
+        "definition": "Linguistic structure and coherence across sequences of sentences or conversational turns.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "coreference",
+        "en": "Coreference Resolution",
+        "fa": "رفع هم مرجعی",
+        "aliases": [],
+        "definition": "Clustering mentions (names, noun phrases, pronouns) that refer to the same real-world discourse entity.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "word-type",
+        "en": "Word Type vs. Token",
+        "fa": "گونه واژه در برابر تکرار واژه",
+        "aliases": [],
+        "definition": "A type is a distinct vocabulary entry; a token is one occurrence in a corpus (\"the cat saw the dog\": 5 tokens, 4 types).",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "heaps-law",
+        "en": "Heaps' / Herdan's Law",
+        "fa": "قانون هیپس / هردان",
+        "aliases": [],
+        "definition": "Empirical sublinear growth of vocabulary size with corpus length: , typically – .",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "unicode-code-point",
+        "en": "Unicode Code Point",
+        "fa": "نقطه کد یونیکد",
+        "aliases": [],
+        "definition": "Abstract integer identifier assigned to a character in the Unicode standard, written U+XXXX (e.g., U+06CC for ی).",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "grapheme-cluster",
+        "en": "Grapheme Cluster",
+        "fa": "خوشه نوشتاری",
+        "aliases": [],
+        "definition": "A user-perceived single character, which may consist of multiple Unicode code points (base + combining marks or ZWJ emoji sequences).",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "normalization",
+        "en": "Unicode Normalization (NFC / NFD / NFKC / NFKD)",
+        "fa": "نرمال سازی یونیکد",
+        "aliases": [],
+        "definition": "Canonical or compatibility composition/decomposition ensuring visually equivalent strings compare equal; script-variant mapping (ي → ی) is separate.",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "bpe",
+        "en": "Byte-Pair Encoding (BPE)",
+        "fa": "رمزگذاری جفت بایت ها (BPE)",
+        "aliases": [],
+        "definition": "Subword tokenizer that iteratively merges the most frequent adjacent symbol pair during training and replays the ordered merge list at encoding time.",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "token-fertility",
+        "en": "Token Fertility",
+        "fa": "بار توکنی",
+        "aliases": [],
+        "definition": "Average number of subword tokens produced per whitespace word; high fertility inflates compute and context usage for a language.",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "oov",
+        "en": "Out-of-Vocabulary (OOV)",
+        "fa": "خارج از واژگان (OOV)",
+        "aliases": [],
+        "definition": "A word or symbol not present in a model's fixed training vocabulary, mapped to <UNK> in word-level models.",
+        "module": "tokenization-bpe",
+        "moduleTitle": "Words, Unicode & Subword Tokenization (BPE)"
+    },
+    {
+        "id": "regex",
+        "en": "Regular Expression",
+        "fa": "عبارت باقاعده",
+        "aliases": [],
+        "definition": "Algebraic pattern over disjunction, concatenation, and Kleene closure describing regular languages recognized by finite automata.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "capture-group",
+        "en": "Capture Group & Backreference",
+        "fa": "گروه ثبت شده و ارجاع پسین",
+        "aliases": [],
+        "definition": "Parenthesized regex sub-pattern whose matched text is stored and can be referenced later as \\1 or $1.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "eliza-effect",
+        "en": "ELIZA Effect",
+        "fa": "اثر الیزا",
+        "aliases": [],
+        "definition": "Human tendency to attribute understanding and empathy to simple rule-based conversational programs.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "edit-distance",
+        "en": "Minimum Edit Distance",
+        "fa": "فاصله ویرایش کمینه",
+        "aliases": [],
+        "definition": "Minimum total cost of insertions, deletions, and substitutions transforming one string into another.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "levenshtein",
+        "en": "Levenshtein Distance",
+        "fa": "فاصله لونشتاین",
+        "aliases": [],
+        "definition": "Minimum edit distance allowing insertion, deletion, and substitution (without adjacent transposition).",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "alignment",
+        "en": "String Alignment",
+        "fa": "هم ترازی رشته ها",
+        "aliases": [],
+        "definition": "A character-by-character correspondence between source and target strings showing matches, substitutions, and gaps.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "noisy-channel",
+        "en": "Noisy-Channel Model",
+        "fa": "مدل کانال نویزی",
+        "aliases": [],
+        "definition": "Bayesian decoding framework recovering intended message from corrupted observation : .",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "language-model",
+        "en": "Language Model (LM)",
+        "fa": "مدل زبانی",
+        "aliases": [],
+        "definition": "A probabilistic model assigning probabilities to token/word sequences or predicting .",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "markov-assumption",
+        "en": "Markov Assumption",
+        "fa": "فرض مارکوف",
+        "aliases": [],
+        "definition": "Approximating the full history conditioning of the next token by only the previous tokens.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "mle",
+        "en": "Maximum Likelihood Estimation (MLE)",
+        "fa": "برآورد بیشترین درستنمایی",
+        "aliases": [],
+        "definition": "Parameter estimate maximizing probability of training data; for N-grams, relative count ratios.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "perplexity",
+        "en": "Perplexity (PP)",
+        "fa": "پیچیدگی (Perplexity)",
+        "aliases": [],
+        "definition": "Inverse normalized sequence likelihood ; geometric average branching factor of a model.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "smoothing",
+        "en": "Smoothing",
+        "fa": "هموارسازی",
+        "aliases": [],
+        "definition": "Redistributing probability mass from observed events to unseen events to avoid zero probabilities.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "laplace-smoothing",
+        "en": "Laplace / Add-k Smoothing",
+        "fa": "هموارسازی لاپلاس / add-k",
+        "aliases": [],
+        "definition": "Adding pseudo-count ( for Laplace) to every event count and normalizing by .",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "interpolation",
+        "en": "Linear Interpolation",
+        "fa": "درون یابی خطی",
+        "aliases": [],
+        "definition": "Combining higher- and lower-order N-gram estimates with convex weights tuned on dev data.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "kneser-ney",
+        "en": "Kneser–Ney Smoothing",
+        "fa": "هموارسازی نِزر-نی",
+        "aliases": [],
+        "definition": "Discounted smoothing that backs off to continuation probability proportional to the number of distinct contexts a word follows.",
+        "module": "ngram-lms",
+        "moduleTitle": "N-gram Language Models, Perplexity & Smoothing"
+    },
+    {
+        "id": "generative-classifier",
+        "en": "Generative Classifier",
+        "fa": "طبقه بند مولد",
+        "aliases": [],
+        "definition": "Classifier modeling and using Bayes' rule for prediction (e.g., Naive Bayes).",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "discriminative-classifier",
+        "en": "Discriminative Classifier",
+        "fa": "طبقه بند تفکیکی",
+        "aliases": [],
+        "definition": "Classifier modeling or a decision boundary directly (e.g., logistic regression, CRF).",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "naive-bayes",
+        "en": "Multinomial Naive Bayes",
+        "fa": "بیز ساده چندجمله ای",
+        "aliases": [],
+        "definition": "Bag-of-words generative classifier assuming word counts are conditionally independent given the class.",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "binarized-nb",
+        "en": "Binarized Naive Bayes",
+        "fa": "بیز ساده دودویی",
+        "aliases": [],
+        "definition": "Naive Bayes variant clipping word counts per document to occurrence (0/1), often better for sentiment.",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "precision-recall",
+        "en": "Precision & Recall",
+        "fa": "دقت و فراخوانی",
+        "aliases": [],
+        "definition": "Precision = TP/(TP+FP) (purity of positive predictions); Recall = TP/(TP+FN) (coverage of true positives).",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "f1-score",
+        "en": "F1 Score",
+        "fa": "معیار F1",
+        "aliases": [],
+        "definition": "Harmonic mean of precision and recall: .",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "macro-f1",
+        "en": "Micro- vs. Macro-F1",
+        "fa": "معیار F1 خرد در برابر کلان",
+        "aliases": [],
+        "definition": "Micro-F1 pools counts across classes (support-weighted); macro-F1 averages per-class F1 unweighted.",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "cross-validation",
+        "en": "k-fold Cross-Validation",
+        "fa": "اعتبارسنجی متقاطع k-fold",
+        "aliases": [],
+        "definition": "Partitioning development data into k folds, training on k−1 and validating on the held-out fold in rotation.",
+        "module": "naive-bayes",
+        "moduleTitle": "Text Classification with Naive Bayes & Evaluation"
+    },
+    {
+        "id": "sigmoid",
+        "en": "Sigmoid Function",
+        "fa": "تابع سیگموید",
+        "aliases": [],
+        "definition": ", squashing real logits into for binary probabilities.",
+        "module": "logistic-regression",
+        "moduleTitle": "Logistic Regression, Softmax & Gradient Descent"
+    },
+    {
+        "id": "softmax",
+        "en": "Softmax Function",
+        "fa": "تابع Softmax",
+        "aliases": [],
+        "definition": "Normalized exponential over K class logits producing a categorical probability distribution summing to 1.",
+        "module": "logistic-regression",
+        "moduleTitle": "Logistic Regression, Softmax & Gradient Descent"
+    },
+    {
+        "id": "cross-entropy",
+        "en": "Cross-Entropy Loss",
+        "fa": "خطای آنتروپی متقاطع",
+        "aliases": [],
+        "definition": "Negative log-likelihood of true labels under predicted distribution: .",
+        "module": "logistic-regression",
+        "moduleTitle": "Logistic Regression, Softmax & Gradient Descent"
+    },
+    {
+        "id": "gradient-descent",
+        "en": "Stochastic Gradient Descent (SGD)",
+        "fa": "گرادیان کاهشی تصادفی",
+        "aliases": [],
+        "definition": "Iterative optimization updating parameters opposite to mini-batch/sample loss gradients scaled by learning rate η.",
+        "module": "logistic-regression",
+        "moduleTitle": "Logistic Regression, Softmax & Gradient Descent"
+    },
+    {
+        "id": "regularization",
+        "en": "L2 Regularization (Weight Decay)",
+        "fa": "تنظیم L2 (کاهش وزن)",
+        "aliases": [],
+        "definition": "Adding to the loss to penalize large weights and reduce overfitting.",
+        "module": "logistic-regression",
+        "moduleTitle": "Logistic Regression, Softmax & Gradient Descent"
+    },
+    {
+        "id": "pos-tagging",
+        "en": "Part-of-Speech (POS) Tagging",
+        "fa": "برچسب زنی ادوات سخن",
+        "aliases": [],
+        "definition": "Assigning each token its grammatical word class (NOUN, VERB, ADJ, DET…) in context.",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "hmm",
+        "en": "Hidden Markov Model (HMM)",
+        "fa": "مدل مارکوف پنهان",
+        "aliases": [],
+        "definition": "Generative sequence model with latent Markov states emitting observations.",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "viterbi",
+        "en": "Viterbi Algorithm",
+        "fa": "الگوریتم ویتربی",
+        "aliases": [],
+        "definition": "Dynamic programming algorithm finding the single most probable hidden state path using max-product recurrences in .",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "forward-algorithm",
+        "en": "Forward Algorithm",
+        "fa": "الگوریتم فوروارد",
+        "aliases": [],
+        "definition": "Dynamic programming algorithm summing probability over all hidden paths to compute in .",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "crf",
+        "en": "Conditional Random Field (CRF)",
+        "fa": "میدان تصادفی شرطی",
+        "aliases": [],
+        "definition": "Globally normalized discriminative sequence model over arbitrary overlapping feature functions.",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "ner",
+        "en": "Named Entity Recognition (NER)",
+        "fa": "شناسایی موجودیت های نامدار",
+        "aliases": [],
+        "definition": "Detecting and typing named-entity spans such as PER, ORG, LOC, and GPE.",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "bio-tagging",
+        "en": "BIO / BIOES Encoding",
+        "fa": "کدگذاری BIO / BIOES",
+        "aliases": [],
+        "definition": "Token-tagging scheme for spans: Beginning, Inside, Outside (plus End, Single in BIOES).",
+        "module": "sequence-labeling",
+        "moduleTitle": "Sequence Labeling: POS Tagging, HMMs & NER"
+    },
+    {
+        "id": "homonymy",
+        "en": "Homonymy",
+        "fa": "هم نامی",
+        "aliases": [],
+        "definition": "Unrelated word senses sharing the same form by historical accident (شیر: lion / milk / tap).",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "polysemy",
+        "en": "Polysemy",
+        "fa": "چندمعنایی",
+        "aliases": [],
+        "definition": "Multiple semantically related senses of a single lexeme (newspaper as publisher vs. printed paper).",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "hyponymy",
+        "en": "Hyponymy / Hypernymy",
+        "fa": "رابطه نوع و جنس (IS-A)",
+        "aliases": [],
+        "definition": "Taxonomic subtype/supertype relation: sparrow IS-A bird (sparrow is hyponym, bird is hypernym).",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "wordnet",
+        "en": "WordNet & Synset",
+        "fa": "شبکه WordNet و سین ست",
+        "aliases": [],
+        "definition": "Lexical database organizing word senses into synonym sets (synsets) with glosses and semantic relation edges.",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "wsd",
+        "en": "Word Sense Disambiguation (WSD)",
+        "fa": "رفع ابهام معنایی واژه",
+        "aliases": [],
+        "definition": "Selecting which dictionary sense of a word is intended in a given context.",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "lesk",
+        "en": "Simplified Lesk Algorithm",
+        "fa": "الگوریتم ساده شده لِسک",
+        "aliases": [],
+        "definition": "WSD heuristic choosing the sense whose gloss/example content words overlap most with context words.",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "pmi",
+        "en": "Pointwise Mutual Information (PMI / PPMI)",
+        "fa": "اطلاعات متقابل نقطه ای (PMI / PPMI)",
+        "aliases": [],
+        "definition": ": association beyond chance; PPMI clips negatives to 0.",
+        "module": "lexical-semantics",
+        "moduleTitle": "Lexical Semantics, WordNet & Word Sense Disambiguation"
+    },
+    {
+        "id": "distributional-hypothesis",
+        "en": "Distributional Hypothesis",
+        "fa": "فرضیه توزیعی",
+        "aliases": [],
+        "definition": "Words occurring in similar contexts tend to have similar meanings (Firth, 1957; Harris, 1954).",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "tf-idf",
+        "en": "TF-IDF",
+        "fa": "وزن دهی TF-IDF",
+        "aliases": [],
+        "definition": "Term-frequency × inverse-document-frequency weighting downweighting corpus-ubiquitous terms in term-document matrices.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "cosine-similarity",
+        "en": "Cosine Similarity",
+        "fa": "شباهت کسینوسی",
+        "aliases": [],
+        "definition": "Normalized dot product measuring vector angle independent of magnitude.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "word2vec",
+        "en": "Word2vec / Skip-gram",
+        "fa": "مدل Word2vec / Skip-gram",
+        "aliases": [],
+        "definition": "Predictive static embedding model learning dense target/context vectors from sliding context windows.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "sgns",
+        "en": "Negative Sampling (SGNS)",
+        "fa": "نمونه گیری منفی (SGNS)",
+        "aliases": [],
+        "definition": "Training Skip-gram as binary logistic discrimination between real context pairs and k noise words drawn from unigram^0.75.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "analogy",
+        "en": "Vector Analogy (3CosAdd)",
+        "fa": "تشابه برداری",
+        "aliases": [],
+        "definition": "Solving a : b :: c : ? via vector offset under cosine similarity.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "weat",
+        "en": "WEAT (Word Embedding Association Test)",
+        "fa": "آزمون تداعی بردارها (WEAT)",
+        "aliases": [],
+        "definition": "Statistical test quantifying differential association between target word sets (e.g., career/family) and attribute sets (male/female).",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "contextual-embedding",
+        "en": "Contextual Embedding",
+        "fa": "بردار متنی (Contextual)",
+        "aliases": [],
+        "definition": "Token vector computed as a function of the entire surrounding sequence by a deep encoder/decoder, varying across occurrences.",
+        "module": "word-embeddings",
+        "moduleTitle": "Distributional Semantics, TF-IDF & Word2Vec"
+    },
+    {
+        "id": "activation-function",
+        "en": "Activation Function",
+        "fa": "تابع فعال سازی",
+        "aliases": [],
+        "definition": "Element-wise non-linearity (ReLU, tanh, sigmoid, GELU) enabling multi-layer networks to learn non-linear functions.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "relu",
+        "en": "ReLU & GELU",
+        "fa": "توابع ReLU و GELU",
+        "aliases": [],
+        "definition": "ReLU = max(0, z); GELU = z·Φ(z), smooth Gaussian-weighted gating standard in Transformers.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "computation-graph",
+        "en": "Computation Graph",
+        "fa": "گراف محاسباتی",
+        "aliases": [],
+        "definition": "Directed acyclic graph of primitive tensor/scalar operations recording forward values for reverse-mode differentiation.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "backpropagation",
+        "en": "Backpropagation",
+        "fa": "پس انتشار",
+        "aliases": [],
+        "definition": "Reverse-mode automatic differentiation propagating loss adjoints backward via the chain rule.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "rnn",
+        "en": "Recurrent Neural Network (RNN)",
+        "fa": "شبکه عصبی بازگشتی (RNN)",
+        "aliases": [],
+        "definition": "Sequence network maintaining hidden state with weights shared across time.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "vanishing-gradient",
+        "en": "Vanishing / Exploding Gradients",
+        "fa": "محوشدن / انفجار گرادیان",
+        "aliases": [],
+        "definition": "Exponential decay or growth of BPTT gradients from repeated Jacobian multiplication across many time steps.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "lstm",
+        "en": "LSTM (Long Short-Term Memory)",
+        "fa": "حافظه کوتاه مدت بلند (LSTM)",
+        "aliases": [],
+        "definition": "Gated RNN with additive cell state preserving long-range gradient flow.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "encoder-decoder",
+        "en": "Encoder–Decoder (Seq2Seq)",
+        "fa": "رمزگذار-رمزگشا (Seq2Seq)",
+        "aliases": [],
+        "definition": "Architecture encoding an input sequence into representations from which a decoder generates an output sequence via cross-attention.",
+        "module": "neural-rnns",
+        "moduleTitle": "Neural Networks, Backpropagation & RNN/LSTMs"
+    },
+    {
+        "id": "self-attention",
+        "en": "Self-Attention",
+        "fa": "توجه به خود",
+        "aliases": [],
+        "definition": "Mechanism where each position computes a softmax-weighted mixture of value vectors based on query–key dot products within the same sequence.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "qkv",
+        "en": "Query, Key, Value (Q, K, V)",
+        "fa": "پرسمان، کلید و مقدار (Q, K, V)",
+        "aliases": [],
+        "definition": "Learned linear projections of token states: queries seek information, keys index it, values carry the content aggregated.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "multi-head-attention",
+        "en": "Multi-Head Attention (MHA)",
+        "fa": "توجه چندسر (MHA)",
+        "aliases": [],
+        "definition": "Running h parallel attention heads in separate representation subspaces, concatenating and projecting with .",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "causal-mask",
+        "en": "Causal Masking",
+        "fa": "ماسک علی",
+        "aliases": [],
+        "definition": "Setting attention logits to future positions ( ) to before softmax so generation cannot peek ahead.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "layer-norm",
+        "en": "Layer Normalization (Pre-norm)",
+        "fa": "نرمال سازی لایه ای (پیش نرمال)",
+        "aliases": [],
+        "definition": "Normalizing each token vector across feature dimensions to mean 0 / variance 1 with learned gain/bias; pre-norm places it before sublayers.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "residual-stream",
+        "en": "Residual Connection / Stream",
+        "fa": "اتصال / جریان باقیمانده",
+        "aliases": [],
+        "definition": "Identity skip path letting layers add refinements to a shared token representation and gradients flow unimpeded.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "rope",
+        "en": "Rotary Position Embedding (RoPE)",
+        "fa": "کدگذاری چرخشی موقعیت (RoPE)",
+        "aliases": [],
+        "definition": "Rotating query/key dimension pairs by position-proportional angles across geometric frequencies so inner products encode relative offset.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "temperature",
+        "en": "Temperature Sampling",
+        "fa": "نمونه برداری با دما",
+        "aliases": [],
+        "definition": "Dividing logits by τ before softmax: τ < 1 sharpens, τ > 1 flattens the next-token distribution.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "top-p",
+        "en": "Top-p (Nucleus) Sampling",
+        "fa": "نمونه برداری هسته (top-p)",
+        "aliases": [],
+        "definition": "Sampling from the smallest set of most probable tokens whose cumulative probability reaches threshold p.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "beam-search",
+        "en": "Beam Search",
+        "fa": "جستجوی پرتو",
+        "aliases": [],
+        "definition": "Heuristic breadth-limited search keeping B highest-scoring partial hypotheses per step, often with length normalization.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "kv-cache",
+        "en": "KV Cache",
+        "fa": "حافظه نهان KV",
+        "aliases": [],
+        "definition": "Storing per-layer key/value tensors of past tokens during decoding to avoid recomputing prefix attention.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "sft",
+        "en": "Supervised Fine-Tuning (SFT)",
+        "fa": "تنظیم دقیق نظارت شده (SFT)",
+        "aliases": [],
+        "definition": "Instruction tuning on (prompt, response) pairs computing cross-entropy loss on response tokens only.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "lora",
+        "en": "LoRA (Low-Rank Adaptation)",
+        "fa": "تطبیق رتبه پایین (LoRA)",
+        "aliases": [],
+        "definition": "PEFT method freezing base weight and training of rank , adding parameters.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "rlhf",
+        "en": "RLHF / PPO",
+        "fa": "یادگیری تقویتی از بازخورد انسانی (RLHF)",
+        "aliases": [],
+        "definition": "Training a Bradley–Terry reward model from human preferences, then optimizing policy reward minus KL penalty with PPO.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "dpo",
+        "en": "Direct Preference Optimization (DPO)",
+        "fa": "بهینه سازی مستقیم ترجیحات (DPO)",
+        "aliases": [],
+        "definition": "Closed-form logistic preference loss on log-ratio between chosen and rejected responses, without an explicit reward model.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "rlvr",
+        "en": "RL with Verifiable Rewards (RLVR)",
+        "fa": "یادگیری تقویتی با پاداش قابل راستی آزمایی (RLVR)",
+        "aliases": [],
+        "definition": "Reinforcement learning using programmatic correctness checkers (math answer match, code unit tests) instead of learned preference rewards.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "bert-mlm",
+        "en": "Masked Language Modeling (MLM)",
+        "fa": "مدل سازی زبانی ماسک دار (MLM)",
+        "aliases": [],
+        "definition": "BERT pretraining objective reconstructing 15% selected tokens (80% [MASK], 10% random, 10% unchanged) from bidirectional context.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "logit-lens",
+        "en": "Logit Lens",
+        "fa": "عدسی لگیت",
+        "aliases": [],
+        "definition": "Applying final LayerNorm and unembedding to intermediate residual states to inspect layer-by-layer vocabulary predictions.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "induction-head",
+        "en": "Induction Head",
+        "fa": "سر القایی",
+        "aliases": [],
+        "definition": "Attention circuit copying the token that followed a previous occurrence of the current token: [A][B] … [A] → [B].",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "inverted-index",
+        "en": "Inverted Index",
+        "fa": "نمایه معکوس",
+        "aliases": [],
+        "definition": "Data structure mapping each term to a postings list of documents (and positions/counts) containing it.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "bm25",
+        "en": "BM25",
+        "fa": "رتبه بند BM25",
+        "aliases": [],
+        "definition": "Probabilistic sparse retrieval scoring function with term-frequency saturation ( ) and document-length normalization ( ).",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "rag",
+        "en": "Retrieval-Augmented Generation (RAG)",
+        "fa": "تولید تقویت شده با بازیابی (RAG)",
+        "aliases": [],
+        "definition": "Conditioning a generative LLM on top-k passages retrieved from an external index at inference time, with citations.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "ndcg",
+        "en": "nDCG (Normalized Discounted Cumulative Gain)",
+        "fa": "بهره تجمعی تخفیف یافته نرمال شده (nDCG)",
+        "aliases": [],
+        "definition": "Ranking metric summing graded relevance gains discounted by , divided by ideal ranking DCG.",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "chrf",
+        "en": "chrF (Character n-gram F-score)",
+        "fa": "معیار chrF (امتیاز F نویسه ای)",
+        "aliases": [],
+        "definition": "Reference-based MT metric computing over averaged character n-gram precision and recall (whitespace stripped).",
+        "module": "transformers-llms",
+        "moduleTitle": "Transformers, Pretraining, Post-training & RAG"
+    },
+    {
+        "id": "mel-scale",
+        "en": "Mel Scale & Log-Mel Filterbank",
+        "fa": "مقیاس مل و بانک فیلتر لگاریتمی مل",
+        "aliases": [],
+        "definition": "Perceptual frequency warping ; triangular filters pool DFT power into perceptually spaced log-energy channels.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "mfcc",
+        "en": "MFCC (Mel-Frequency Cepstral Coefficients)",
+        "fa": "ضرایب کپسترال فرکانس مل (MFCC)",
+        "aliases": [],
+        "definition": "First ~13 DCT-II coefficients of log-Mel filterbank energies per 25 ms frame, summarizing vocal-tract spectral envelope.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "ctc",
+        "en": "CTC (Connectionist Temporal Classification)",
+        "fa": "طبقه بندی زمانی بی اتصال (CTC)",
+        "aliases": [],
+        "definition": "Alignment-free sequence loss summing frame-level paths that collapse (merge repeats, then drop blanks ϵ) to the target transcript.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "wer",
+        "en": "Word Error Rate (WER)",
+        "fa": "نرخ خطای واژه (WER)",
+        "aliases": [],
+        "definition": "ASR metric from minimum word-level edit alignment against the reference transcript.",
+        "module": "regex-edit-distance",
+        "moduleTitle": "Regular Expressions, ELIZA & Minimum Edit Distance"
+    },
+    {
+        "id": "cky",
+        "en": "CKY Parsing",
+        "fa": "تجزیه CKY",
+        "aliases": [],
+        "definition": "Bottom-up dynamic-programming constituency parser for CNF grammars running in with unary closure.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    },
+    {
+        "id": "uas-las",
+        "en": "UAS & LAS",
+        "fa": "دقت اتصال بدون برچسب و با برچسب (UAS/LAS)",
+        "aliases": [],
+        "definition": "Dependency parsing accuracy: UAS checks assigned head; LAS requires both correct head and dependency label.",
+        "module": "linguistic-levels",
+        "moduleTitle": "Levels of Linguistic Processing"
+    }
+]
